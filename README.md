@@ -97,7 +97,7 @@ Yazılımımız, asenkron çalışan ve birbirini denetleyen bağımsız modüll
 
 ---
 
-## � Küresel Rekabet ve Stratejik Analiz (Competitor Analysis)
+##  Küresel Rekabet ve Stratejik Analiz (Competitor Analysis)
 
 Projemiz, dünya genelindeki Hyperloop ekosistemiyle teknik olarak kıyaslanabilir ve birçok noktada özgün çözümler sunmaktadır:
 
@@ -107,7 +107,7 @@ Projemiz, dünya genelindeki Hyperloop ekosistemiyle teknik olarak kıyaslanabil
 
 ---
 
-## �🚀 Kurulum, Simülasyon ve Deploy (User Manual)
+## 🚀 Kurulum, Simülasyon ve Deploy (User Manual)
 
 ### Geliştirici Gereksinimleri
 - **Python:** 3.9 veya 3.10 (Stabilite için önerilir)
